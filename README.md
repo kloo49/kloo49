@@ -8,7 +8,7 @@
 - Lab Assistant at Haase Lab at Scripps Institution of Oceanography
 
 ### 🔭 Education
-Masters of Environmental Data Science at University of California, Santa Barbara. (current)
+Masters of Environmental Data Science at University of California, Santa Barbara. (current)\
 Bachelor of Science in Geoscience at University of California, San Diego.
 <!--
 **kloo49/kloo49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
